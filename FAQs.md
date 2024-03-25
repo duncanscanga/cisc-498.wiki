@@ -40,17 +40,18 @@ First, ensure your internet connection is stable and that you're following the s
 
 ### How do I know if my submission was successful?
 
-Upon successful submission, you will receive a confirmation message. You can also verify the status of your submissions in the "My Submissions" section.
+You can verify the status of your submissions in the "Latest Submission" section of the assignment.
+![Screenshot 2024-03-25 at 11 46 04](https://github.com/duncanscanga/cisc-498/assets/84865436/247a165b-7805-4244-b3a4-3183f8af7655)
 
 ## Feedback and Grades
 
 ### When will I receive feedback on my submission?
 
-Feedback is typically generated and made available shortly after submission. However, the timing may vary based on the complexity of the assignment and the volume of submissions.
+Feedback is typically generated and made available shortly after submission. However, the timing may vary based on the complexity of the assignment and the volume of submissions as TAs will manually review all assignments.
 
 ### What if I disagree with my grade or feedback?
 
-If you have concerns about your grade or feedback, discuss them directly with your instructor. They can provide clarifications and, if necessary, re-evaluate your submission.
+If you have concerns about your grade or feedback, discuss them directly with your instructor or TA. 
 
 ---
 

@@ -15,13 +15,16 @@ The system manages user authentication, allowing instructors to share a code for
 
 Students can upload their code directly to the system, which associates each submission with their unique student ID.
 
-![Student Submissions Screenshot]
+![upload-assignment](https://github.com/duncanscanga/cisc-498/assets/84865436/3c5bc6cf-cec9-4d1b-900d-17fea7fc5362)
+
 
 ### Assignment Creation & Management
 
 Instructors can create assignments specifying details such as name, due dates, grading criteria, and associated test cases.
 
-![Assignment Creation Screenshot]
+![Screenshot 2024-03-25 at 11 30 07](https://github.com/duncanscanga/cisc-498/assets/84865436/37bc8dfa-3e52-4f1b-a8ce-0fa47540d380)
+![Screenshot 2024-03-25 at 11 30 24](https://github.com/duncanscanga/cisc-498/assets/84865436/9a7d299e-e448-4c27-89d2-f7cf39b4e7e2)
+
 
 ## Code Evaluation & Feedback
 
@@ -29,7 +32,9 @@ Instructors can create assignments specifying details such as name, due dates, g
 
 Supports predefined input/output tests for evaluating code. Hidden test cases can be revealed post-deadline to ensure fairness.
 
-![Test Cases Screenshot]
+![Screenshot 2024-03-25 at 11 30 53](https://github.com/duncanscanga/cisc-498/assets/84865436/5074d90e-eb0e-4fdc-b1c0-97a250f52ead)
+
+![Screenshot 2024-03-25 at 11 30 58](https://github.com/duncanscanga/cisc-498/assets/84865436/f8b7564a-32a4-4b0d-adc0-b3eaf49f3ab3)
 
 ### Real-time Compilation & Automated Testing
 

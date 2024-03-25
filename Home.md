@@ -2,6 +2,15 @@
 
 Welcome to the official wiki for the cisc-498 project! This wiki serves as a comprehensive guide to help you understand and use the cisc-498 application. Whether you're a student, instructor, or developer, you'll find all the resources you need to get started, understand the application's features, and contribute to the project.
 
+## Quick Links
+
+- [Getting Started](Getting-Started)
+- [Installation Guide](Installation-Guide)
+- [Feature Overview](Feature-Overview)
+- [Usage Examples](Usage-Examples)
+- [Troubleshooting](Troubleshooting)
+- [FAQs](FAQs)
+
 ## Getting Started
 
 New to cisc-498? Start here to learn about the application and how to set it up for your needs. [Getting Started](Getting-Started)

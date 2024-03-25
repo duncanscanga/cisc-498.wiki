@@ -34,13 +34,14 @@ Supports predefined input/output tests for evaluating code. Hidden test cases ca
 
 ![Screenshot 2024-03-25 at 11 30 53](https://github.com/duncanscanga/cisc-498/assets/84865436/5074d90e-eb0e-4fdc-b1c0-97a250f52ead)
 
-![Screenshot 2024-03-25 at 11 30 58](https://github.com/duncanscanga/cisc-498/assets/84865436/f8b7564a-32a4-4b0d-adc0-b3eaf49f3ab3)
+![Screenshot 2024-03-25 at 11 31 44](https://github.com/duncanscanga/cisc-498/assets/84865436/a63c0f06-a941-4912-b367-d35d7377e70c)
+
 
 ### Real-time Compilation & Automated Testing
 
 Implements real-time code compilation and automatically runs test cases against submissions, providing immediate feedback.
 
-![Automated Testing Screenshot]
+![Screenshot 2024-03-25 at 11 32 34](https://github.com/duncanscanga/cisc-498/assets/84865436/d513b916-7e7d-474c-adcc-555f8964e13d)
 
 ### Detailed Feedback & Error Handling
 

@@ -1,6 +1,5 @@
 # Frequently Asked Questions (FAQs)
 
-This page aims to address common questions and concerns users might have while using the cisc-498 auto-grading tool.
 
 ## General Questions
 

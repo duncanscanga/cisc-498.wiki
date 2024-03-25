@@ -35,6 +35,7 @@ To create a new course, follow these steps:
 
 Repeat these steps to create as many courses as needed. Remember, the course code must be unique for each course.
 
+--
 
 ### Submitting an Assignment
 

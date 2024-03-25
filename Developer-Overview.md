@@ -19,7 +19,7 @@ This Flask application follows a modular structure to keep the codebase clean an
 
 - **`models.py`**: Defines the database schema and ORM models. Refer to this file when making changes to the database structure.
 
-- **`*controllers.py`** and **`*controller.py`**: These files contain the route definitions and associated view functions. To add new routes or modify existing ones, you'll typically work within these files. The `*controller.py` pattern indicates specific controllers like `assignmentController.py` or `courseController.py`, organized by functionality.
+- **`controllers.py`** and **`*controller.py`**: These files contain the route definitions and associated view functions. To add new routes or modify existing ones, you'll typically work within these files. The `*controller.py` pattern indicates specific controllers like `assignmentController.py` or `courseController.py`, organized by functionality.
 
 ## Making Changes
 
@@ -39,15 +39,12 @@ This Flask application follows a modular structure to keep the codebase clean an
 
 ## Contributing
 
-We welcome contributions from the developer community. Whether it's adding new features, fixing bugs, or improving documentation, your input is valuable. Here's how you can contribute:
+Here's how you can contribute:
 
 1. Fork the repository.
 2. Create a new branch for your feature or fix.
 3. Implement your changes.
 4. Submit a pull request against the main branch.
 
-## Need Help?
 
-If you have questions or need further assistance, don't hesitate to reach out to the project maintainers or file an issue on GitHub.
-
-Thank you for contributing to the Auto-Grader project!
+Thank you for contributing!

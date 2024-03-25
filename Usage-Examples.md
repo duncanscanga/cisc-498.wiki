@@ -42,7 +42,7 @@ To add a TA to a course, follow these steps:
 
    
 ![Screenshot 2024-03-25 at 17 15 37](https://github.com/duncanscanga/cisc-498/assets/84865436/2eaa1a23-aae1-4de9-80a7-d8c5d179b42e)
-1. **Add TA**: Select the "Add TA" button from the list and enter their email.
+1. **Add TA**: Select the "Add TA" button and enter their email.
 ![Screenshot 2024-03-25 at 17 15 47](https://github.com/duncanscanga/cisc-498/assets/84865436/9aba8133-997c-4f8f-ac18-4a3f140bc743)
 
 

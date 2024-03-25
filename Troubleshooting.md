@@ -13,9 +13,12 @@ Encountering issues or have questions about the cisc-498 auto-grading tool? This
 
 - **Contact Your Instructor:** If you're facing technical issues or have questions about assignment requirements or feedback, reach out to your course instructor for guidance.
 
+
 ### System Behavior or Technical Problems
 
 - **Submit a Request to Admin:** If you encounter system errors, unexpected behavior, or have suggestions for improvements, please submit a request through the "Contact Admin" feature within the system.
+
+![Screenshot 2024-03-25 at 11 39 35](https://github.com/duncanscanga/cisc-498/assets/84865436/7f4fbce8-9cfa-4b3a-b40e-536c77666b5a)
 
 ## For Instructors and Teaching Assistants
 
@@ -26,6 +29,8 @@ Encountering issues or have questions about the cisc-498 auto-grading tool? This
 ### System Behavior or Technical Problems
 
 - **Submit a Request to Admin:** If you encounter system errors, unexpected behavior, or have suggestions for improvements, please submit a request through the "Contact Admin" feature within the system.
+![Screenshot 2024-03-25 at 11 39 35](https://github.com/duncanscanga/cisc-498/assets/84865436/7f4fbce8-9cfa-4b3a-b40e-536c77666b5a)
+
 
 ## Reporting Bugs or Requesting Features
 

@@ -42,26 +42,16 @@ Supports predefined input/output tests for evaluating code. Hidden test cases ca
 Implements real-time code compilation and automatically runs test cases against submissions, providing immediate feedback.
 
 ![Screenshot 2024-03-25 at 11 32 34](https://github.com/duncanscanga/cisc-498/assets/84865436/d513b916-7e7d-474c-adcc-555f8964e13d)
-
-### Detailed Feedback & Error Handling
-
-Generates detailed feedback for students, highlighting discrepancies between expected and actual output, and detects logic errors within the code.
-
-![Feedback Generation Screenshot]
+![Screenshot 2024-03-25 at 11 32 23](https://github.com/duncanscanga/cisc-498/assets/84865436/1f509a44-f7a2-4031-8d0e-2d38c564e00c)
 
 ## Roles, Permissions, and Data Management
 
 ### Distinct User Roles
 
 Distinguishes between students, instructors, and TAs, each with tailored access and permissions.
+![register](https://github.com/duncanscanga/cisc-498/assets/84865436/f418c2b2-b2fc-43b9-b204-edef63de66fb)
 
-![Roles and Permissions Screenshot]
 
-### Data Retention & Security
-
-Manages the storage and automatic clearance of code, marks, and test cases, adhering to data retention policies.
-
-![Data Retention Screenshot]
 
 ## Additional Features
 
@@ -69,27 +59,23 @@ Manages the storage and automatic clearance of code, marks, and test cases, adhe
 
 Integrates with tools like Moss for plagiarism detection, ensuring the originality of submissions.
 
-![Plagiarism Detection Screenshot]
+![Screenshot 2024-03-25 at 11 34 38](https://github.com/duncanscanga/cisc-498/assets/84865436/7ee3c882-e423-4e10-b351-5975a96019ec)
+
 
 ### Export & Reporting
 
-Facilitates the export of grades in a format compatible with OnQ or as a CSV file, aiding in the efficient reporting of student performance.
+Facilitates the export of grades into a CSV file.
 
-![Result Export Screenshot]
+![Screenshot 2024-03-25 at 11 35 23](https://github.com/duncanscanga/cisc-498/assets/84865436/9f3f5732-77c4-4b18-81de-002a62c389b1)
 
-### User-Friendly Interface
-
-Features an intuitive and easy-to-navigate interface for all user roles, enhancing system interaction.
-
-![User Interface Screenshot]
 
 ### Customization & Extra Checks
 
 Allows instructors to add custom checks for evaluating code, including comment blocks and variable names, ensuring a comprehensive assessment.
 
-![Custom Checks Screenshot]
+
 
 ---
 
-These features are designed to streamline the grading process, providing a seamless experience for both educators and students. For a detailed guide on using each feature, refer to our comprehensive user manual and interactive tutorials.
+These features are designed to streamline the grading process, providing a seamless experience for both educators and students. For a detailed guide on using each feature, refer to our demo video
 

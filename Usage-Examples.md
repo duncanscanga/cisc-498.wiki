@@ -70,7 +70,8 @@ To create an assignment, follow these steps:
 2. **Fill Details**: Fill in Assignment Details.
 
 
-![Screenshot 2024-03-25 at 17 24 32](https://github.com/duncanscanga/cisc-498/assets/84865436/2b146325-74a7-436f-9a89-e5aa86710160)
+![Screenshot 2024-03-25 at 17 24 27](https://github.com/duncanscanga/cisc-498/assets/84865436/d5f240b9-ad9f-4f8a-964d-af628e18438b)
+
 
 3. **View Details**: View and Edit Assignment Details.
 ![Screenshot 2024-03-25 at 17 24 48](https://github.com/duncanscanga/cisc-498/assets/84865436/2255c696-2556-4f2d-809d-6aea8a5ff235)

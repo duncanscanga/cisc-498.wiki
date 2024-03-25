@@ -59,6 +59,22 @@ To assign TA to students, follow these steps:
 3. **Select and De-Select Students**: Select the students you want to assign to the TA and click "Assign"
 ![Screenshot 2024-03-25 at 17 19 37](https://github.com/duncanscanga/cisc-498/assets/84865436/f73f5176-8157-4c8c-ae55-070e3ef47d52)
 
+### Create Assignment
+To create an assignment, follow these steps:
+
+1. **Create Assignment**: Select the "Add Assignment" button from the Course Details Page.
+
+
+![Screenshot 2024-03-25 at 17 24 32](https://github.com/duncanscanga/cisc-498/assets/84865436/625d7d88-6cf4-4092-96b8-0b3eab522ad7)
+
+2. **Fill Details**: Fill in Assignment Details.
+
+
+![Screenshot 2024-03-25 at 17 24 32](https://github.com/duncanscanga/cisc-498/assets/84865436/2b146325-74a7-436f-9a89-e5aa86710160)
+
+3. **View Details**: View and Edit Assignment Details.
+![Screenshot 2024-03-25 at 17 24 48](https://github.com/duncanscanga/cisc-498/assets/84865436/2255c696-2556-4f2d-809d-6aea8a5ff235)
+
 ---
 
 ## Student:

@@ -44,6 +44,15 @@ Implements real-time code compilation and automatically runs test cases against 
 ![Screenshot 2024-03-25 at 11 32 34](https://github.com/duncanscanga/cisc-498/assets/84865436/d513b916-7e7d-474c-adcc-555f8964e13d)
 ![Screenshot 2024-03-25 at 11 32 23](https://github.com/duncanscanga/cisc-498/assets/84865436/1f509a44-f7a2-4031-8d0e-2d38c564e00c)
 
+### Manage Precision Errors For Output Comparison
+
+Instructors can input a tolerance value to be used when comparing code output to account for precision errors in C.
+![Screenshot 2024-03-25 at 14 49 58](https://github.com/duncanscanga/cisc-498/assets/84865436/e0c8727c-2f25-4cfd-93e5-b0a1ba761630)
+
+![Screenshot 2024-03-25 at 14 50 13](https://github.com/duncanscanga/cisc-498/assets/84865436/cd3cd4bb-27ee-486a-87ab-69c8d4f9dc67)
+![Screenshot 2024-03-25 at 14 50 32](https://github.com/duncanscanga/cisc-498/assets/84865436/9bfe20ef-ccdf-4142-952b-41f960bba77c)
+
+
 ## Roles, Permissions, and Data Management
 
 ### Distinct User Roles

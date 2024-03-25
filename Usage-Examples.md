@@ -67,3 +67,22 @@ To join a course, follow these steps:
 ### Submitting an Assignment
 
 ---
+## TA
+
+To create an account, follow these steps:
+
+1. **Register**: Create an account with 'TA' Role.
+
+   
+![Screenshot 2024-03-25 at 17 13 28](https://github.com/duncanscanga/cisc-498/assets/84865436/35350ef8-5ca1-45da-924c-5778b83f9ddb)
+
+
+2.  **Login**: Ensure you're logged in with a TA account.
+
+  
+![Screenshot 2024-03-25 at 17 13 37](https://github.com/duncanscanga/cisc-498/assets/84865436/2f972b68-20e1-4608-970b-78f08073e286)
+
+
+
+
+---

@@ -12,16 +12,6 @@ Access is provided via a link or through your course management system. If you'r
 - **Students:** For issues related to assignments, submissions, or feedback, please contact your instructor.
 - **Instructors and TAs:** For technical support or system queries, use the "Contact Admin" feature within the system.
 
-## Technical Issues
-
-### What should I do if I encounter an error or a bug?
-
-Please report any errors or bugs through the "Contact Admin" option, providing a detailed description of the issue, steps to reproduce it, and any relevant screenshots.
-
-### Can I suggest new features?
-
-Yes, we welcome suggestions for new features or improvements! Please submit your ideas through the "Contact Admin" feature with a detailed explanation.
-
 ## Account and Submissions
 
 ### How do I submit my assignment?
@@ -51,6 +41,18 @@ Feedback is typically generated and made available shortly after submission. How
 ### What if I disagree with my grade or feedback?
 
 If you have concerns about your grade or feedback, discuss them directly with your instructor or TA. 
+
+
+## Technical Issues
+
+### What should I do if I encounter an error or a bug?
+
+Please report any errors or bugs through the "Contact Admin" option, providing a detailed description of the issue, steps to reproduce it, and any relevant screenshots.
+
+### Can I suggest new features?
+
+Yes, we welcome suggestions for new features or improvements! Please submit your ideas through the "Contact Admin" feature with a detailed explanation.
+
 
 ---
 

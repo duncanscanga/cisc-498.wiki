@@ -112,9 +112,14 @@ To submit an assignment, follow these steps:
 ![Screenshot 2024-03-25 at 17 30 45](https://github.com/duncanscanga/cisc-498/assets/84865436/9945a961-0d27-4460-a0a0-eea9a796c376)
 
 3. **Upload Assignment**: Upload your Assignment file.
-![Screenshot 2024-03-25 at 17 30 57](https://github.com/duncanscanga/cisc-498/assets/84865436/fe60b56c-b8fc-49d4-9d64-bf43dae6a72b)
+![Screenshot 2024-03-25 at 17 30 54](https://github.com/duncanscanga/cisc-498/assets/84865436/21d63fbc-be24-4750-a2cd-080387778cab)
 
-4. **View Grade**: View the Visible Test Cases.
+4. **View Submission**: View the Submission.
+
+![Screenshot 2024-03-25 at 17 30 57](https://github.com/duncanscanga/cisc-498/assets/84865436/3bbfad51-3364-4923-9f04-ac9031f29377)
+
+
+5. **View Grade**: View the Visible Test Cases.
 
 ![Screenshot 2024-03-25 at 17 31 01](https://github.com/duncanscanga/cisc-498/assets/84865436/442b6900-fc86-40e1-b34d-022e31a17326)
 

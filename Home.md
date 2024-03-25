@@ -8,7 +8,9 @@ Welcome to the official wiki for the Queen's University CISC-498 Autograder! Thi
 - [Installation Guide](Installation-Guide)
 - [Feature Overview](Feature-Overview)
 - [Future Developer Overview](Developer-Overview)
-- [Usage Examples](Usage-Examples)
+- [Usage Examples For Students](Usage-Examples-Student)
+- [Usage Examples For Instructors](Usage-Examples-Instructor)
+- [Usage Examples For TAs](Usage-Examples-TA)
 - [Troubleshooting](Troubleshooting)
 - [FAQs](FAQs)
 

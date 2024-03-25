@@ -4,9 +4,10 @@ The cisc-498 auto-grading tool is designed to enhance the educational experience
 
 ## User Authentication & Verification
 
-The system manages user authentication, allowing instructors to upload student details via a CSV file. Verification emails are sent to confirm the validity of student accounts.
+The system manages user authentication, allowing instructors to share a code for students to join their courses. For further security, instructors manually add TAs by email address.
+![register](https://github.com/duncanscanga/cisc-498/assets/84865436/89cb5293-172e-4229-a611-4225561208ab)
+![add-ta](https://github.com/duncanscanga/cisc-498/assets/84865436/4621bd97-34a3-4870-88b4-dc73ecf1d14b)
 
-![User Authentication & Verification Screenshot]
 
 ## Submission & Assignment Management
 

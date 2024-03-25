@@ -45,8 +45,6 @@ We welcome contributions from the developer community. Whether it's adding new f
 3. Implement your changes.
 4. Submit a pull request against the main branch.
 
-For more information on contributing, check out our [contribution guidelines](https://github.com/duncanscanga/cisc-498/CONTRIBUTING.md).
-
 ## Need Help?
 
 If you have questions or need further assistance, don't hesitate to reach out to the project maintainers or file an issue on GitHub.

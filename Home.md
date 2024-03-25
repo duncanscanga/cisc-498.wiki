@@ -6,6 +6,7 @@ Welcome to the official wiki for the cisc-498 project! This wiki serves as a com
 
 - [Getting Started](#getting-started)
 - [Installation Guide](#installation-guide)
+- [Future Developer Guide](#developer-guide)
 - [Feature Overview](#feature-overview)
 - [Usage Examples](#usage-examples)
 - [Troubleshooting](#troubleshooting)
@@ -22,6 +23,11 @@ Find detailed instructions on how to install cisc-498 on various platforms. Whet
 ## Feature Overview
 
 Discover the full capabilities of cisc-498. This section provides an overview of all the features and how they can benefit you. [Feature Overview](Feature-Overview)
+
+
+## Future Developer Overview
+
+This section provides an overview of the main files and outlines the process to make changes. [Developer Overview](Developer-Overview)
 
 ## Usage Examples
 

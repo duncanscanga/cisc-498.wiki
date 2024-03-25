@@ -2,6 +2,10 @@
 
 This guide will walk you through setting up your local development environment and deploying the application using Docker.
 
+## Details
+The system is python based Flask application which uses a sqlite database locally during development, but a MySQL database in production configured through docker. 
+Consult the docker-compose.yml file for details on deployment. 
+
 ## Local Development Setup
 
 To set up your local development environment, follow these steps:

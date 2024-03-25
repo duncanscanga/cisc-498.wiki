@@ -18,7 +18,7 @@ This Flask application follows a modular structure to keep the codebase clean an
 
 - **`models.py`**: Defines the database schema and ORM models. Refer to this file when making changes to the database structure.
 
-- **`controllers.py`** and **`*controller.py`**: These files contain the route definitions and associated view functions. To add new routes or modify existing ones, you'll typically work within these files. The `*controller.py` pattern indicates specific controllers like `AssignmentController.py` or `CourseController.py`, organized by functionality.
+- **`controllers.py`** and **`*controller.py`**: These files contain the route definitions and associated view functions. To add new routes or modify existing ones, you'll typically work within these files. The `*controller.py` pattern indicates specific controllers like `assignmentController.py` or `courseController.py`, organized by functionality.
 
 ## Making Changes
 

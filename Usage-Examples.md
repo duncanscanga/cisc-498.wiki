@@ -42,12 +42,22 @@ To add a TA to a course, follow these steps:
 
    
 ![Screenshot 2024-03-25 at 17 15 37](https://github.com/duncanscanga/cisc-498/assets/84865436/2eaa1a23-aae1-4de9-80a7-d8c5d179b42e)
-1. **Add TA**: Select the "Add TA" button and enter their email.
+2. **Add TA**: Select the "Add TA" button and enter their email.
 ![Screenshot 2024-03-25 at 17 15 47](https://github.com/duncanscanga/cisc-498/assets/84865436/9aba8133-997c-4f8f-ac18-4a3f140bc743)
 
 
 
-### Submitting an Assignment
+### Assign TA to Students
+To assign TA to students, follow these steps:
+
+1. **Navigate to the Course Page**: Select the Course from the Menu or from the home page.
+![Screenshot 2024-03-25 at 17 19 25](https://github.com/duncanscanga/cisc-498/assets/84865436/1960ffbf-98fd-475e-8816-1b29caa06b48)
+
+2. **Select the TA**: Select the TA from the list and view the list of students assigned to them.
+![Screenshot 2024-03-25 at 17 19 33](https://github.com/duncanscanga/cisc-498/assets/84865436/530654fa-91c1-44af-bd63-fea691c5f166)
+
+3. **Select and De-Select Students**: Select the students you want to assign to the TA and click "Assign"
+![Screenshot 2024-03-25 at 17 19 37](https://github.com/duncanscanga/cisc-498/assets/84865436/f73f5176-8157-4c8c-ae55-070e3ef47d52)
 
 ---
 

@@ -9,7 +9,6 @@ Welcome to the official wiki for the cisc-498 project! This wiki serves as a com
 - [Feature Overview](#feature-overview)
 - [Usage Examples](#usage-examples)
 - [Troubleshooting](#troubleshooting)
-- [Contributing to cisc-498](#contributing-to-cisc-498)
 - [FAQs](#faqs)
 
 ## Getting Started
@@ -32,9 +31,6 @@ Learn how to use cisc-498 effectively with these practical examples. Whether you
 
 Encounter an issue? Check out our troubleshooting guide for solutions to common problems and tips on how to resolve them. [Troubleshooting](Troubleshooting)
 
-## Contributing to cisc-498
-
-Interested in contributing to the cisc-498 project? We welcome contributions of all kinds from anyone willing to help improve the application. Find out how you can contribute here. [Contributing to cisc-498](Contributing)
 
 ## FAQs
 

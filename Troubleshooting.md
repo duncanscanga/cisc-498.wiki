@@ -48,4 +48,4 @@ If you need immediate assistance or if the issue significantly impacts your abil
 
 ---
 
-Your feedback and reports are valuable to us in making the cisc-498 auto-grading tool more efficient and user-friendly. Thank you for your cooperation and understanding.
+

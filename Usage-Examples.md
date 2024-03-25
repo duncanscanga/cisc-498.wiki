@@ -2,6 +2,8 @@
 
 This page provides a series of usage examples to help you get familiar with the Auto-Grader. Follow the step-by-step guides below for common tasks.
 
+### Instructor:
+
 ## Create a Course
 
 To create a new course, follow these steps:

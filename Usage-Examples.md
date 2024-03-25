@@ -4,7 +4,7 @@ This page provides a series of usage examples to help you get familiar with the 
 
 ## Instructor:
 
-# Create a Course
+### Create a Course
 
 To create a new course, follow these steps:
 
@@ -37,7 +37,7 @@ Repeat these steps to create as many courses as needed. Remember, the course cod
 
 ---
 
-# Submitting an Assignment
+### Submitting an Assignment
 
 (Template for another flow. Provide detailed steps and link to screenshots just like the "Create a Course" example above.)
 

@@ -34,7 +34,7 @@ This Flask application follows a modular structure to keep the codebase clean an
 
 ### Updating Backend Logic
 
-- Backend functionalities are mainly handled within the `*Server.py` files, where `*` corresponds to specific features like `AssignmentServer.py` or `UserServer.py`. To add new functionalities or modify the backend processes, make your changes in the relevant server file.
+- Backend functionalities are mainly handled within the `*Server.py` files, where `*` corresponds to specific features like `assignmentServer.py` or `userServer.py`. To add new functionalities or modify the backend processes, make your changes in the relevant server file.
 
 ## Contributing
 

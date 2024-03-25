@@ -10,7 +10,7 @@ Welcome to the official wiki for the Queen's University CISC-498 Autograder! Thi
 - [Future Developer Overview](Developer-Overview)
 - [Usage Examples For Students](Usage-Examples-Student)
 - [Usage Examples For Instructors](Usage-Examples-Instructor)
-- [Usage Examples For TAs](Usage-Examples-TA)
+- [Usage Examples For TAs](Usage-Examples)
 - [Troubleshooting](Troubleshooting)
 - [FAQs](FAQs)
 

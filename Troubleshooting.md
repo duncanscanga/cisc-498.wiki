@@ -32,7 +32,7 @@
 
 ## Reporting Bugs or Requesting Features
 
-We are continually working to improve the cisc-498 auto-grading tool. If you discover a bug or have a feature request, please follow these steps:
+If you discover a bug or have a feature request, please follow these steps:
 
 1. **Detailed Description:** Prepare a detailed description of the issue or feature request. For bugs, include steps to reproduce the issue, screenshots, and any error messages you encountered.
 2. **Submit Request:** Use the "Contact Admin" option within the system to submit your report. Ensure you provide your contact information for follow-up.

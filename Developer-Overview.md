@@ -1,10 +1,11 @@
 # Developer Overview
 
-Welcome to the Developer Overview for the Auto-Grader project. This Flask application is designed to streamline the grading process for programming assignments, with an emphasis on user-friendliness and efficiency. Below, you'll find guidance on the application structure, how to run it locally, and how to contribute to its development.
+Welcome to the Developer Overview for the Auto-Grader project. This application was initially developed for a first-year Introduction to Programming course, and 'C' was the language chosen. However, the system is built to allow other languages to be added in the future. For example, by changing the required file type for student uploads and creating a new method to run the student's code, new languages such as Python could be added in the future.
+
 
 ## Getting Started
 
-Before diving into development, ensure you've set up your local development environment. Please refer to the [Installation Guide](https://github.com/duncanscanga/cisc-498/wiki/Installation-Guide) section of our Wiki for detailed instructions on running the application locally.
+Please refer to the [Installation Guide](https://github.com/duncanscanga/cisc-498/wiki/Installation-Guide) section of our Wiki for detailed instructions on running the application locally.
 
 ## Application Structure
 
@@ -14,11 +15,11 @@ This Flask application follows a modular structure to keep the codebase clean an
 
 - **`static/`**: Static files like CSS, JavaScript, and images should be placed in this directory.
 
-- **`app.py`**: The entry point to the Flask application. This script initializes the app and includes configurations.
+- **`__init__.py`**: The entry point to the Flask application. This script initializes the app and includes configurations.
 
 - **`models.py`**: Defines the database schema and ORM models. Refer to this file when making changes to the database structure.
 
-- **`controllers.py`** and **`*controller.py`**: These files contain the route definitions and associated view functions. To add new routes or modify existing ones, you'll typically work within these files. The `*controller.py` pattern indicates specific controllers like `assignmentController.py` or `courseController.py`, organized by functionality.
+- **`*controllers.py`** and **`*controller.py`**: These files contain the route definitions and associated view functions. To add new routes or modify existing ones, you'll typically work within these files. The `*controller.py` pattern indicates specific controllers like `assignmentController.py` or `courseController.py`, organized by functionality.
 
 ## Making Changes
 

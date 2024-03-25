@@ -21,5 +21,6 @@ The primary purpose of this tool is to:
 - **User-Defined Tests**: Instructors can input their tests for each assessment, assigning marks to each.
 - **Role-Based Access**: Differentiated roles for students, TAs, and instructors, providing appropriate levels of access and visibility.
 - **Detailed Feedback**: Highlights discrepancies between expected and actual output, pinpointing incorrect lines of code for easy revision.
+- **Manual Grading**: TAs can be assigned to students and can adjust late marks manually, add comments, and review test case marks for each assignment.
 
 

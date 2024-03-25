@@ -1,6 +1,6 @@
 # Feature Overview
 
-The cisc-498 auto-grading tool is designed to enhance the educational experience in programming courses by automating the evaluation of student submissions. This guide provides an overview of its key features. For a detailed guide on using each feature, refer to our demo video.
+The cisc-498 auto-grading tool is designed to enhance the educational experience in programming courses by automating the evaluation of student submissions. This guide provides an overview of its key features. For a detailed guide on using each feature, refer to our demo video or usage examples.
 
 ## User Authentication & Verification
 

@@ -1,0 +1,88 @@
+# Feature Overview
+
+The cisc-498 auto-grading tool is designed to enhance the educational experience in programming courses by automating the evaluation of student submissions. This guide provides an overview of its key features.
+
+## User Authentication & Verification
+
+The system manages user authentication, allowing instructors to upload student details via a CSV file. Verification emails are sent to confirm the validity of student accounts.
+
+![User Authentication & Verification Screenshot]
+
+## Submission & Assignment Management
+
+### Student Submissions
+
+Students can upload their code directly to the system, which associates each submission with their unique student ID.
+
+![Student Submissions Screenshot]
+
+### Assignment Creation & Management
+
+Instructors can create assignments specifying details such as name, due dates, grading criteria, and associated test cases.
+
+![Assignment Creation Screenshot]
+
+## Code Evaluation & Feedback
+
+### Pre-defined & Hidden Test Cases
+
+Supports predefined input/output tests for evaluating code. Hidden test cases can be revealed post-deadline to ensure fairness.
+
+![Test Cases Screenshot]
+
+### Real-time Compilation & Automated Testing
+
+Implements real-time code compilation and automatically runs test cases against submissions, providing immediate feedback.
+
+![Automated Testing Screenshot]
+
+### Detailed Feedback & Error Handling
+
+Generates detailed feedback for students, highlighting discrepancies between expected and actual output, and detects logic errors within the code.
+
+![Feedback Generation Screenshot]
+
+## Roles, Permissions, and Data Management
+
+### Distinct User Roles
+
+Distinguishes between students, instructors, and TAs, each with tailored access and permissions.
+
+![Roles and Permissions Screenshot]
+
+### Data Retention & Security
+
+Manages the storage and automatic clearance of code, marks, and test cases, adhering to data retention policies.
+
+![Data Retention Screenshot]
+
+## Additional Features
+
+### Plagiarism Detection
+
+Integrates with tools like Moss for plagiarism detection, ensuring the originality of submissions.
+
+![Plagiarism Detection Screenshot]
+
+### Export & Reporting
+
+Facilitates the export of grades in a format compatible with OnQ or as a CSV file, aiding in the efficient reporting of student performance.
+
+![Result Export Screenshot]
+
+### User-Friendly Interface
+
+Features an intuitive and easy-to-navigate interface for all user roles, enhancing system interaction.
+
+![User Interface Screenshot]
+
+### Customization & Extra Checks
+
+Allows instructors to add custom checks for evaluating code, including comment blocks and variable names, ensuring a comprehensive assessment.
+
+![Custom Checks Screenshot]
+
+---
+
+These features are designed to streamline the grading process, providing a seamless experience for both educators and students. For a detailed guide on using each feature, refer to our comprehensive user manual and interactive tutorials.
+

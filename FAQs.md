@@ -29,6 +29,11 @@ Yes, we welcome suggestions for new features or improvements! Please submit your
 
 Assignments can be submitted directly through the system by uploading your code file or entering your code in the provided text area, depending on the assignment's setup.
 
+### How do I join a course?
+
+Courses are created by Instructors. Instructors then will share the 'Course Code' and a 'Unique Course String' that will be used on the "Join Course" page. 
+![Screenshot 2024-03-25 at 11 45 13](https://github.com/duncanscanga/cisc-498/assets/84865436/c61a1d71-2cdf-489a-b726-7dead8112773)
+
 ### What if my submission doesn't go through?
 
 First, ensure your internet connection is stable and that you're following the submission guidelines. If problems persist, contact your instructor for guidance.

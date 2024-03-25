@@ -36,12 +36,34 @@ To create a new course, follow these steps:
 Repeat these steps to create as many courses as needed. Remember, the course code must be unique for each course.
 
 
-### Submitting an Assignment
 
-(Template for another flow. Provide detailed steps and link to screenshots just like the "Create a Course" example above.)
+### Submitting an Assignment
 
 ---
 
 ## Student:
+
+### Join a Course
+
+To join a course, follow these steps:
+
+1. **Register**: Create an account with 'Student' Role.
+
+   ![Screenshot 2024-03-25 at 17 08 11](https://github.com/duncanscanga/cisc-498/assets/84865436/19b20c87-e958-4fff-92fb-c305d6e36bdb)
+
+2.  **Login**: Ensure you're logged in with a student account.
+
+  
+![Screenshot 2024-03-25 at 17 08 21](https://github.com/duncanscanga/cisc-498/assets/84865436/7838251d-c425-4ae5-90f2-4966b19cbe1d)
+
+
+3.  **Enroll in Course**: Enter the Course Code and Enrollment Code shared with you by your Instructor.
+
+![Screenshot 2024-03-25 at 17 08 55](https://github.com/duncanscanga/cisc-498/assets/84865436/7606938a-c177-4937-a0ce-25b0fad88741)
+
+4.  **View Course Details**: View Course Details and Assignments
+![Screenshot 2024-03-25 at 17 08 59](https://github.com/duncanscanga/cisc-498/assets/84865436/a18c2aba-d07b-44e9-8239-754ec679cbe0)
+
+### Submitting an Assignment
 
 ---

@@ -46,7 +46,7 @@ We are continually working to improve the cisc-498 auto-grading tool. If you dis
 
 ## Immediate Assistance
 
-If you need immediate assistance or if the issue significantly impacts your ability to teach or learn, please contact the system administrator directly at `admin@example.com`.
+If you need immediate assistance or if the issue significantly impacts your ability to teach or learn, please contact the system administrator directly at `[queensautograder@gmail.com](mailto:queensautograder@gmail.com)`.
 
 ---
 

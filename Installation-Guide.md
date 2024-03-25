@@ -1,6 +1,6 @@
 # Installation Guide
 
-Welcome to the Installation Guide for the Auto-Grader for the Engineering Department at Queen's University. This guide will walk you through setting up your local development environment and deploying the application using Docker.
+This guide will walk you through setting up your local development environment and deploying the application using Docker.
 
 ## Local Development Setup
 

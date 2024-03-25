@@ -1,7 +1,5 @@
 # Troubleshooting
 
-Encountering issues or have questions about the cisc-498 auto-grading tool? This guide provides steps on how to seek help or report problems effectively.
-
 ## For Students
 
 ### Issues with Submissions or Feedback

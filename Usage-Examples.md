@@ -33,7 +33,17 @@ To create a new course, follow these steps:
    ![Course Details](https://github.com/duncanscanga/cisc-498/assets/84865436/e2a1de69-a8e6-41d9-b164-4f6dbf2a262c)
 
 
-Repeat these steps to create as many courses as needed. Remember, the course code must be unique for each course.
+
+### Add TA to a Course
+
+To add a TA to a course, follow these steps:
+
+1. **Navigate to the Course Page**: Select the Course from the Menu or from the home page.
+
+   
+![Screenshot 2024-03-25 at 17 15 37](https://github.com/duncanscanga/cisc-498/assets/84865436/2eaa1a23-aae1-4de9-80a7-d8c5d179b42e)
+1. **Add TA**: Select the "Add TA" button from the list and enter their email.
+![Screenshot 2024-03-25 at 17 15 47](https://github.com/duncanscanga/cisc-498/assets/84865436/9aba8133-997c-4f8f-ac18-4a3f140bc743)
 
 
 
